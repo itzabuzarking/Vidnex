@@ -71,25 +71,25 @@ h1{font:700 clamp(48px,6.5vw,78px)/.99 'Space Grotesk';letter-spacing:-4.5px;mar
 </div></header>
 <main id="top">
 <section class="hero wrap"><div class="hero-grid">
-<div class="hero-copy"><div class="eyebrow"><span class="pulse"></span> Your video workspace</div><h1>Your videos.<br><span class="gradient">Your space.</span></h1><p class="lead">A focused way to open direct video files from the web. Paste a video link and let your browser handle the source — without unreliable CORS fetches.</p><div class="hero-meta"><span><b class="check">✓</b> Direct video files</span><span><b class="check">✓</b> Opens at source</span><span><b class="check">✓</b> No account needed</span></div></div>
+<div class="hero-copy"><div class="eyebrow"><span class="pulse"></span> Your video workspace</div><h1>Your videos.<br><span class="gradient">Your space.</span></h1><p class="lead">Download direct video files through VIDNEX. Paste a public HTTPS video-file link and VIDNEX will stream it as a download.</p><div class="hero-meta"><span><b class="check">✓</b> Direct video files</span><span><b class="check">✓</b> Opens at source</span><span><b class="check">✓</b> No account needed</span></div></div>
 <div class="workspace" id="workspace">
-<div class="workspace-head"><strong>VIDNEX workspace</strong><small>DIRECT LINK MODE</small></div>
-<div class="panel active" id="linkPanel" role="tabpanel"><label class="url-label" for="videoUrl">Video file URL</label><div class="url-row"><input id="videoUrl" type="url" placeholder="https://example.com/video.mp4" autocomplete="url"><button class="secondary" id="pasteBtn" type="button">Paste</button><button class="primary" id="fetchBtn" type="button">Open video ↗</button></div><p class="hint">Paste a direct HTTPS link to a video file. Social post links are not supported by this direct-link tool.</p><div class="status" id="urlStatus" aria-live="polite">Ready. Paste a direct video URL to open it at its original host.</div></div>
+<div class="workspace-head"><strong>VIDNEX workspace</strong><small>DIRECT DOWNLOAD</small></div>
+<div class="panel active" id="linkPanel" role="tabpanel"><label class="url-label" for="videoUrl">Direct video file URL</label><div class="url-row"><input id="videoUrl" type="url" placeholder="https://example.com/video.mp4" autocomplete="url"><button class="secondary" id="pasteBtn" type="button">Paste</button><button class="primary" id="fetchBtn" type="button">Download video ↓</button></div><p class="hint">Supports public direct video-file URLs (for example, MP4 or WebM). Social post pages and protected streams are not supported.</p><div class="status" id="urlStatus" aria-live="polite">Ready. Paste a direct video-file URL to download.</div></div>
 
 </div>
 </div></section>
-<div class="trust-strip"><div class="wrap trust-inner"><span><i>✦</i> Clean, focused interface</span><span><i>✦</i> Opens at original source</span><span><i>✦</i> No file upload required</span><span><i>✦</i> Honest download status</span></div></div>
+<div class="trust-strip"><div class="wrap trust-inner"><span><i>✦</i> Clean, focused interface</span><span><i>✦</i> Direct file download</span><span><i>✦</i> No file upload required</span><span><i>✦</i> Honest download status</span></div></div>
 <section class="section wrap" id="features"><div class="section-head"><div class="kicker">The VIDNEX approach</div><h2>Small details. Smoother workflow.</h2><p>Designed to make everyday video tasks feel straightforward.</p></div><div class="features">
-<article class="feature"><div class="feature-icon">⌁</div><h3>Direct source access</h3><p>Open the original video URL in your browser, avoiding the CORS restriction caused by cross-origin fetch requests.</p></article>
-<article class="feature"><div class="feature-icon">◈</div><h3>No upload step</h3><p>VIDNEX sends you straight to the video host. Your link is not routed through a third-party proxy.</p></article>
-<article class="feature"><div class="feature-icon">✳</div><h3>Clear download guidance</h3><p>Some hosts download immediately; others open a video player. Use the browser download control when available.</p></article>
+<article class="feature"><div class="feature-icon">⌁</div><h3>Direct source access</h3><p>VIDNEX streams supported public video files to your browser as an attachment.</p></article>
+<article class="feature"><div class="feature-icon">◈</div><h3>No upload step</h3><p>A protected download endpoint checks public hosts and streams the file without forwarding your browser cookies.</p></article>
+<article class="feature"><div class="feature-icon">✳</div><h3>Clear download guidance</h3><p>Direct video files download as attachments. Source availability and file-size limits still apply.</p></article>
 </div></section>
 <section class="section wrap" id="how"><div class="section-head"><div class="kicker">Three simple steps</div><h2>How to use VIDNEX.</h2></div><div class="steps">
-<article class="step"><div class="num">01 / CHOOSE</div><h3>Paste a direct link</h3><p>Use a direct HTTPS URL that points to a video file, not a social media post page.</p></article>
-<article class="step"><div class="num">02 / CHECK</div><h3>Open the source</h3><p>VIDNEX opens the original URL directly instead of fetching it through JavaScript.</p></article>
-<article class="step"><div class="num">03 / SAVE</div><h3>Save from your browser</h3><p>The host may download the file or display it in a browser player with its own download controls.</p></article>
+<article class="step"><div class="num">01 / CHOOSE</div><h3>Paste a direct link</h3><p>Use a public HTTPS URL that points directly to a video file, not a social media post page.</p></article>
+<article class="step"><div class="num">02 / CHECK</div><h3>Open the source</h3><p>VIDNEX checks the source and streams the video file to your browser.</p></article>
+<article class="step"><div class="num">03 / SAVE</div><h3>Save from your browser</h3><p>Your browser receives the video as a downloadable file.</p></article>
 </div><div class="platform-note"><span class="check">ⓘ</span><div><strong>About social platforms:</strong> YouTube, Instagram, TikTok and similar post URLs are not direct video-file links. VIDNEX does not bypass logins, DRM, privacy settings or platform restrictions. Use official creator download tools or authorized integrations where available.</div></div></section>
-<section class="wrap"><div class="bottom-cta"><h2>Video handling, without the noise.</h2><p>Only download videos you own or have permission to save. Direct access depends on the source website's availability and download settings.</p></div></section>
+<section class="wrap"><div class="bottom-cta"><h2>Video handling, without the noise.</h2><p>Only download videos you own or have permission to save. Direct file URLs only; no social-platform extraction, login bypass, DRM bypass or private content.</p></div></section>
 </main>
 <footer class="footer"><div class="wrap foot"><strong>VIDN<span>EX</span></strong><span>© <span id="year"></span> VIDNEX. Built for a cleaner video workflow.</span><span>Respect creators. Use responsibly.</span></div></footer>
 <script>
@@ -97,11 +97,11 @@ const $=id=>document.getElementById(id);
 function status(el,msg,type=''){el.textContent=msg;el.className='status'+(type?' '+type:'')}
 $('pasteBtn').addEventListener('click',async()=>{try{const v=await navigator.clipboard.readText();if(v){$('videoUrl').value=v;status($('urlStatus'),'Link pasted. Select Open video to continue.','ok')}else status($('urlStatus'),'Your clipboard is empty.')}catch{status($('urlStatus'),'Clipboard access is blocked. Paste the link into the field instead.')}});
 function safeDirectUrl(raw){let u;try{u=new URL(raw.trim())}catch{return null}if(u.protocol!=='https:'||u.username||u.password)return null;const h=u.hostname.toLowerCase();if(h==='localhost'||h.endsWith('.localhost')||h==='127.0.0.1'||h==='0.0.0.0'||h==='::1'||/^10\./.test(h)||/^192\.168\./.test(h)||/^172\.(1[6-9]|2\d|3[01])\./.test(h))return null;return u}
-$('fetchBtn').addEventListener('click',()=>{const u=safeDirectUrl($('videoUrl').value);if(!u){status($('urlStatus'),'Enter a valid HTTPS video URL. Local and private network addresses are not accepted.','error');return}const a=document.createElement('a');a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';a.referrerPolicy='no-referrer';document.body.appendChild(a);a.click();a.remove();status($('urlStatus'),'Opened the original video host in a new tab. If it plays instead of downloading, use the video player download control or your browser Save option.','ok')});
+$('fetchBtn').addEventListener('click',()=>{const u=safeDirectUrl($('videoUrl').value);if(!u){status($('urlStatus'),'Enter a valid public HTTPS video-file URL.','error');return}status($('urlStatus'),'Preparing your download…','busy');const a=document.createElement('a');a.href='/api/download?url='+encodeURIComponent(u.href);a.download='';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();status($('urlStatus'),'Download requested. Supported direct video files will be saved by your browser.','ok')});
 $('videoUrl').addEventListener('keydown',e=>{if(e.key==='Enter')$('fetchBtn').click()});
 $('menuBtn').addEventListener('click',()=>{const open=$('navlinks').classList.toggle('open');$('menuBtn').setAttribute('aria-expanded',String(open))});
 document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>{$('navlinks').classList.remove('open');$('menuBtn').setAttribute('aria-expanded','false')}));
 $('year').textContent=new Date().getFullYear();
-window.addEventListener('beforeunload',()=>{if(objectUrl)URL.revokeObjectURL(objectUrl)});
+
 </script>
 </body></html>
